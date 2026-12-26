@@ -1,0 +1,7 @@
+dataset_size,pipeline_design,median_ms,mean_ms
+10000,Unoptimized (Full Group + Late Filter),25.0,26.67
+10000,Optimized (Early $match + Index),1.0,1.00
+50000,Unoptimized (Full Group + Late Filter),62.0,79.40
+50000,Optimized (Early $match + Index),2.0,2.20
+100000,Unoptimized (Full Group + Late Filter),125.0,124.67
+100000,Optimized (Early $match + Index),10.0,8.93

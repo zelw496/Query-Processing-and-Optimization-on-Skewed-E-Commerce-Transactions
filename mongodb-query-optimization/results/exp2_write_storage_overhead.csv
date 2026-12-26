@@ -1,0 +1,3 @@
+configuration,median_insert_100k_ms,data_size_mb,storage_size_mb,index_size_mb,total_footprint_mb
+Unindexed (_id only),1188.60,27.7,10.4,1.00,11.40
+Indexed (3 Secondary Indexes),1764.19,27.7,10.4,3.89,14.29
